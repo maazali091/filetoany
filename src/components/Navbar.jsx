@@ -78,7 +78,7 @@ function Navbar({ isDark, setIsDark, user, onLogout, authLoading, isPro }) {
               </span>
               
               {/* .tools: 0.6em size, right-0 se exactly 'y' ke neechay set hua hai */}
-              <span className="absolute -bottom-5.5 right-0.5 text-[0.55em] font-bold text-slate-400 dark:text-slate-500 tracking-wide">
+              <span className="absolute -bottom-5.5 right-0.5 text-[0.55em] font-bold text-slate-600 dark:text-slate-500 tracking-wide">
                 .tools
               </span>
               
@@ -94,7 +94,7 @@ function Navbar({ isDark, setIsDark, user, onLogout, authLoading, isPro }) {
             }`}
         >
           {/* NAV LINKS */}
-          <ul className="flex flex-col gap-4 border-t border-slate-300 pt-5 text-slate-700 dark:text-gray-300 md:flex-row md:items-center md:gap-5 md:border-0 xl:pr-50 md:pt-0 xl:gap-7">
+          <ul className="flex flex-col gap-4 border-t border-slate-300 pt-5 text-slate-900 dark:text-gray-200 md:flex-row md:items-center md:gap-5 md:border-0 xl:pr-50 md:pt-0 xl:gap-7">
             <li className="text-2xl md:text-[16px] hover:text-indigo-600 dark:hover:text-white md:text-base xl:text-xl">
               <a href="#tools" onClick={closeSidebar}>
                 Tools

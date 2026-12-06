@@ -15,7 +15,7 @@ function Trust() {
   return (
     <div className='pt-20 pb-20 border-t border-gray-200 dark:border-gray-800 px-5 dark:bg-slate-900'>
       <div className='text-center'>
-        <span className='uppercase text-gray-400 text-sm xl:text-base tracking-widest font-bold'>
+        <span className='uppercase text-gray-600 text-sm xl:text-base tracking-widest font-bold'>
           Trusted by Millions
         </span>
         <h2 className='font-bold text-3xl xl:text-4xl mt-3 dark:text-white text-slate-900'>

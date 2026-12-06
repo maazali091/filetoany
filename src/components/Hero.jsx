@@ -169,7 +169,7 @@ function Hero() {
                 <h1 className='text-6xl/17 xl:text-7xl/20 md:max-w-100 xl:max-w-130 font-bold'>
                     Convert Files <span className='text-indigo-700'>in Seconds</span>
                 </h1>
-                <p className='text-lg/7 text-slate-400 md:max-w-130 tracking-wide'>
+                <p className='text-lg/7 text-slate-600 md:max-w-130 tracking-wide'>
                     Lightning-fast file conversion with military-grade security. Create a free account and get 5 conversions per day — no credit card required.
                 </p>
                 <div className='flex flex-wrap gap-3'>
@@ -216,14 +216,14 @@ function Hero() {
                                 : 'dark:text-blue-600 border-indigo-200 dark:border-slate-500 bg-indigo-100 dark:bg-slate-600'
                                 }`} />
                             <div className='text-center'>
-                                <h3 className='font-bold text-gray-900 mb-1 dark:text-white text-lg'>
+                                <h2 className='font-bold text-gray-900 mb-1 dark:text-white text-lg'>
                                     {isDragging ? 'Drop file here!' : 'Drag & drop here'}
-                                </h3>
+                                </h2>
                                 <span className='text-md font-medium text-gray-500 dark:text-gray-400'>
                                     or click to browse files
                                 </span>
                             </div>
-                            <span className='text-xs text-gray-400 mt-2'>
+                            <span className='text-xs text-gray-500 mt-2'>
                                 Supports: PDF, Word, Excel, Images
                             </span>
                         </div>
@@ -290,7 +290,7 @@ function Hero() {
                 {/* Hidden file input */}
                 <input ref={fileInputRef} type="file" onChange={handleInputChange} className="hidden" multiple accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png"/>
                 {/* ✅ Security Badge */}
-<div className="mt-4 flex items-center justify-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+<div className="mt-4 flex items-center justify-center gap-2 text-xs text-slate-600 dark:text-slate-400">
   <Shield size={14} className="text-emerald-500" />
   <span>Your files are secure. Auto-deleted after 1 hour.</span>
 </div>

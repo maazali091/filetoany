@@ -110,7 +110,7 @@ function App() {
         authLoading={authLoading}
         isPro={isPro}
       />
-      
+    <main>
       {/* ✅ Suspense lagaya hai taake jab page load ho raha ho toh "Loading" show ho */}
       <Suspense fallback={
         <div className="flex h-screen items-center justify-center bg-slate-50 dark:bg-slate-900">
@@ -151,7 +151,7 @@ function App() {
           <Route path='/reset-password' element={<ResetPassword />} />
         </Routes>
       </Suspense>
-      
+      </main>
       <Footer />
       <CookieBanner />
     </>
