@@ -1,0 +1,27 @@
+# FileToAny.tools
+
+> FileToAny is a fast, secure, and free online file conversion tool. 
+> It allows users to easily convert, merge, split, and compress documents and images without any watermarks or hidden fees.
+
+## About FileToAny
+FileToAny provides 10+ professional conversion tools. Users can create a free account to get 5 conversions per day, or upgrade to Pro for unlimited access. The platform ensures military-grade security, and files are automatically deleted after 1 hour.
+
+## Most Popular Tools
+- [Word to PDF](https://www.filetoany.tools/word-to-pdf): Convert Microsoft Word documents to PDF format instantly while preserving layout.
+- [PDF to Word](https://www.filetoany.tools/pdf-to-word): Convert PDF files into editable Microsoft Word documents.
+- [Merge PDF](https://www.filetoany.tools/merge-pdf): Combine multiple PDF files into one single document.
+- [Compress PDF](https://www.filetoany.tools/compress-pdf): Reduce the file size of PDFs without losing quality.
+
+## All Conversion Tools
+- [JPG to PDF](https://www.filetoany.tools/jpg-to-pdf): Convert images to PDF documents.
+- [PDF to JPG](https://www.filetoany.tools/pdf-to-jpg): Extract images from PDF files.
+- [Excel to PDF](https://www.filetoany.tools/excel-to-pdf): Convert Excel spreadsheets to PDF.
+- [PDF to Excel](https://www.filetoany.tools/pdf-to-excel): Convert PDF tables into Excel spreadsheets.
+- [Split PDF](https://www.filetoany.tools/split-pdf): Split a large PDF into multiple smaller files.
+- [Rotate PDF](https://www.filetoany.tools/rotate-pdf): Rotate PDF pages to the correct orientation.
+
+## Information & Pricing
+- [Pricing](https://www.filetoany.tools/pricing): View free limits and Pro subscription plans.
+- [Blog](https://www.filetoany.tools/blog): Guides and articles about file conversion.
+- [Privacy Policy](https://www.filetoany.tools/privacy): How we handle user data.
+- [Terms of Service](https://www.filetoany.tools/terms): Rules for using FileToAny.

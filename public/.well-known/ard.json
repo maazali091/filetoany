@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:filetoany:tools:file-converter",
+      "displayName": "File Converter",
+      "type": "application/mcp-server-card+json",
+      "url": "https://www.filetoany.tools/",
+      "representativeQueries": ["convert file online", "free file converter"]
+    }
+  ]
+}
