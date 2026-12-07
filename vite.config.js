@@ -29,14 +29,14 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   base: process.env.VERCEL ? '/' : '/filetoany/', 
   
-  // ✅ 1. CSS ko chote chunks mein divide karega (Render-blocking kam karne ke liye)
+  //  1. CSS ko chote chunks mein divide karega (Render-blocking kam karne ke liye)
   cssCodeSplit: true, 
 
   build: {
-    // ✅ 2. CSS ko aur chota aur fast banayega
+    // 2. CSS ko aur chota aur fast banayega
     cssMinify: 'lightningcss', 
     
-    // ✅ 3. Vendor code (React, Router) ko alag chunk mein daalega
+    // 3. Vendor code (React, Router) ko alag chunk mein daalega
     rollupOptions: {
       output: {
         manualChunks: {
