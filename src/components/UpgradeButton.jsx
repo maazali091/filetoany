@@ -46,10 +46,10 @@ const UpgradeButton = ({ className = '' }) => {
     setRedirecting(true);
 
     // ✅ LIVE (real) - jab Live Mode mein jaana ho, toh yeh use karein
-    // const checkoutUrl = `https://convertly-tools.lemonsqueezy.com/checkout/buy/9fef6484-04b6-438a-8508-59e65767e8ef?checkout[custom][user_id]=${user.id}&checkout[email]=${user.email}`;
+    const checkoutUrl = `https://convertly-tools.lemonsqueezy.com/checkout/buy/9fef6484-04b6-438a-8508-59e65767e8ef?checkout[custom][user_id]=${user.id}&checkout[email]=${user.email}`;
 
     // ✅ TEST - ab user_id aur email attach kiye hue hain
-    const checkoutUrl = `https://convertly-tools.lemonsqueezy.com/checkout/buy/a0160b45-ffc8-4177-8d8d-b10b8f0aeb9a?checkout[custom][user_id]=${user.id}&checkout[email]=${user.email}`;
+    // const checkoutUrl = `https://convertly-tools.lemonsqueezy.com/checkout/buy/a0160b45-ffc8-4177-8d8d-b10b8f0aeb9a?checkout[custom][user_id]=${user.id}&checkout[email]=${user.email}`;
 
     window.location.href = checkoutUrl;
   };
