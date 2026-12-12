@@ -1,6 +1,7 @@
 import React from "react";
 import { Check, Crown } from "lucide-react";
 import UpgradeButton from "../components/UpgradeButton";
+import { Link } from "react-router-dom";
 
 function PricingPlan({ user }) {
     return (
